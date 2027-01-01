@@ -19,7 +19,7 @@ struct AEONIXNAVIGATION_API AeonixLink
 	uint8 GetLayerIndex() const { return LayerIndex; }
 	void SetLayerIndex(const uint8 aLayerIndex) { LayerIndex = aLayerIndex; }
 
-	uint_fast32_t GetNodeIndex() const { return NodeIndex; }
+	uint32 GetNodeIndex() const { return NodeIndex; }
 	void SetNodeIndex(const uint_fast32_t aNodeIndex) { NodeIndex = aNodeIndex; }
 
 	uint8 GetSubnodeIndex() const { return SubnodeIndex; }
